@@ -1,0 +1,13 @@
+# Rohdaten 
+data/*.csv
+data/*.xlsx
+
+# Ergebnisse
+outputs/
+
+# System- und Umgebungsdateien
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+venv/
+__pycache__/
